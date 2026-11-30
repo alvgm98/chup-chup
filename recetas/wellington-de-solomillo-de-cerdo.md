@@ -41,6 +41,7 @@ ingredientes:
 4. Saltea las setas en dos tandas, a fuego fuerte con un hilo de [aceite], hasta que pierdan el agua y se doren. ⏲ 20 min
 5. Junta las tandas y añade 30 g de [mantequilla], dos chalotas, el ajo y las hojas de [tomillo]. ⏲ 4 min
 6. Moja con 50 ml de [Oporto] y cocina hasta que la sartén quede seca y la pasta mantenga la forma. Añade poca [sal] y [pimienta|pimienta negra]. Deja enfriar.
+   > **Sin Oporto:** Usa vino tinto con cuerpo y 2 cdta de azúcar por cada 200 ml. O bien vermut rojo para la duxelles y, para la salsa, 100 ml de tinto con 50 ml de vermut.
 7. En un cazo, dora los recortes con un poco de aceite y la chalota restante. Moja con el resto del Oporto y reduce a la mitad. ⏲ 8 min
 8. Añade el [caldo|caldo de carne] y una ramita de tomillo. Reduce hasta unos 200 ml, cuela y guarda en la nevera. ⏲ 25 min
 9. Seca muy bien los solomillos y dóralos por todas las caras a fuego muy fuerte, solo para darles color. ⏲ 4 min

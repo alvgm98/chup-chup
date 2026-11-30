@@ -35,6 +35,7 @@ ingredientes:
 ## Preparación
 
 1. Quita a los [solomillos|solomillo de cerdo] la telilla y el cordón lateral. Guarda los recortes para la salsa.
+   > **La víspera:** Los pasos 1 a 12 se hacen el día antes, en unas 2 horas.
 2. Disuelve la [sal|sal (salmuera)] y el [azúcar] en el [agua] y sumerge los solomillos en la nevera. ⏲ 1 h 30 min
    > **Consejo:** No pases de 2 horas o quedarán salados.
 3. Pica muy finas las [setas], sin llegar a puré. Pica las [chalotas|chalota] y el [ajo].
@@ -49,7 +50,8 @@ ingredientes:
    > **Sin Dijon:** Vale mostaza normal en la misma cantidad, con una pizca de pimienta para darle chispa.
 11. Sobre doble capa de film, solapa la mitad del [jamón|jamón serrano] formando un rectángulo y extiende encima la mitad de la duxelles en capa fina.
 12. Pon un solomillo en el borde, enróllalo apretando con el film y retuerce los extremos como un caramelo. Repite con el otro y guárdalos en la nevera hasta el día siguiente.
-13. El día de servir, precalienta el horno a 210 °C, arriba y abajo, con la bandeja dentro.
+13. Precalienta el horno a 210 °C, arriba y abajo, con la bandeja dentro.
+   > **El día de comer:** Del paso 13 al final. Empieza 1 h 15 min antes de sentaros a la mesa.
 14. Estira cada lámina de [hojaldre|masa de hojaldre] hasta 3 mm. Envuelve cada rulo, ya sin film, con la unión debajo, y recorta lo que sobre.
 15. Sella los extremos con [huevo|huevos] batido, dóblalos por debajo y enfría en la nevera. ⏲ 20 min
 16. Pinta con huevo, deja 5 minutos en la nevera y vuelve a pintar. Marca líneas con el lomo del cuchillo y espolvorea la [sal en escamas|sal (escamas)].
@@ -61,6 +63,5 @@ ingredientes:
 
 ## Notas
 
-- **Para organizarte:** Los pasos 1 a 12 se hacen la víspera (unas 2 horas). El día, empieza 1 h 15 min antes de comer.
 - **Consejo:** La humedad deja el hojaldre crudo por debajo: duxelles bien seca, carne fría al envolver y bandeja caliente. La salmuera y el termómetro dejan el cerdo jugoso y sin rosa; a 63 °C con reposo es seguro.
 - **Se conserva:** Dos días en la nevera. Recaliéntalo en el horno a 180 °C; en el microondas el hojaldre se ablanda.

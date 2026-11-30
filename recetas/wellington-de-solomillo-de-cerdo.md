@@ -14,7 +14,7 @@ ingredientes:
   - { id: agua, nombre: agua fría, cantidad: 1.5, unidad: l, grupo: Para la carne }
   - { id: sal (salmuera), nombre: sal, cantidad: 75, unidad: g, grupo: Para la carne }
   - { id: azúcar, nombre: azúcar, cantidad: 1, unidad: cda, grupo: Para la carne }
-  - { id: mostaza, nombre: mostaza de Dijon, cantidad: 2, unidad: cda, grupo: Para la carne }
+  - { id: mostaza, nombre: mostaza de Dijon, opciones: [mostaza normal + pimienta], cantidad: 2, unidad: cda, grupo: Para la carne }
   - { id: setas, nombre: setas variadas, cantidad: 600, unidad: g, nota: "silvestres y de cultivo", grupo: Para la duxelles }
   - { id: chalota, nombre: chalota, plural: chalotas, cantidad: 3, grupo: Para la duxelles }
   - { id: ajo, nombre: diente de ajo, plural: dientes de ajo, cantidad: 2, grupo: Para la duxelles }
@@ -46,6 +46,7 @@ ingredientes:
 8. Añade el [caldo|caldo de carne] y una ramita de tomillo. Reduce hasta unos 200 ml, cuela y guarda en la nevera. ⏲ 25 min
 9. Seca muy bien los solomillos y dóralos por todas las caras a fuego muy fuerte, solo para darles color. ⏲ 4 min
 10. Dobla la punta fina hacia abajo para igualar el grosor, píntalos con la [mostaza] y deja que se enfríen del todo. ⏲ 30 min
+   > **Sin Dijon:** Vale mostaza normal en la misma cantidad, con una pizca de pimienta para darle chispa.
 11. Sobre doble capa de film, solapa la mitad del [jamón|jamón serrano] formando un rectángulo y extiende encima la mitad de la duxelles en capa fina.
 12. Pon un solomillo en el borde, enróllalo apretando con el film y retuerce los extremos como un caramelo. Repite con el otro y guárdalos en la nevera hasta el día siguiente.
 13. El día de servir, precalienta el horno a 210 °C, arriba y abajo, con la bandeja dentro.

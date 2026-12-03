@@ -51,7 +51,7 @@ ingredientes:
 11. Sobre doble capa de film, solapa la mitad del [jamón|jamón serrano] formando un rectángulo y extiende encima la mitad de la duxelles en capa fina.
 12. Pon un solomillo en el borde, enróllalo apretando con el film y retuerce los extremos como un caramelo. Repite con el otro y guárdalos en la nevera hasta el día siguiente.
 13. Precalienta el horno a 210 °C, arriba y abajo, con la bandeja dentro.
-   > **El día de comer:** Del paso 13 al final. Empieza 1 h 15 min antes de sentaros a la mesa.
+   > **El día de comer:** Del paso 13 al final. Empieza 1 h 45 min antes de sentaros a la mesa.
 14. Estira cada lámina de [hojaldre|masa de hojaldre] hasta 3 mm. Envuelve cada rulo, ya sin film, con la unión debajo, y recorta lo que sobre.
 15. Sella los extremos con [huevo|huevos] batido, dóblalos por debajo y enfría en la nevera. ⏲ 20 min
 16. Pinta con huevo, deja 5 minutos en la nevera y vuelve a pintar. Marca líneas con el lomo del cuchillo y espolvorea la [sal en escamas|sal (escamas)].
